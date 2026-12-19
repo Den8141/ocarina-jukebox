@@ -1,0 +1,17 @@
+# Положи аудиофайл в эту папку и впиши его сюда: файл = ноты
+# Ноты окарины: A  v (C-вниз)  > (C-вправо)  < (C-влево)  ^ (C-вверх)
+# Или ноты числами (полутона), их программа дописывает сама для новых файлов.
+# Строка без файла пропускается. # - комментарий.
+
+Zelda's Lullaby.mp3     = < ^ > < ^ >
+Epona's Song.mp3        = ^ < > ^ < >
+Saria's Song.mp3        = v > < v > <
+Sun's Song.mp3          = > v ^ > v ^
+Song of Time.mp3        = > A v > A v
+Song of Storms.mp3      = A v ^ A v ^
+Minuet of Forest.mp3    = A ^ < > < >
+Bolero of Fire.mp3      = v A v A > v > v
+Serenade of Water.mp3   = A v > > <
+Nocturne of Shadow.mp3  = < > > A < > v
+Requiem of Spirit.mp3   = A v A > v A
+Prelude of Light.mp3    = ^ > ^ > < ^
