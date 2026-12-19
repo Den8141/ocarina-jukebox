@@ -1,0 +1,12 @@
+# made on this computer
+.venv/
+__pycache__/
+models/
+settings.json
+voice.json
+*.wav
+script0-1.txt
+
+# your own music stays yours
+songs/*
+!songs/songs.txt
